@@ -2,6 +2,7 @@
 name = "recur"
 version = "0.1.2"
 edition = "2024"
+rust-version = "1.90"
 description = "A human-friendly cron job manager"
 license = "MIT"
 repository = "https://github.com/rvben/recur"
